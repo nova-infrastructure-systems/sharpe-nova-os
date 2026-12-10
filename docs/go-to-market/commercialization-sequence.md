@@ -43,6 +43,8 @@ Retail/institutional isolation
 → live external validation
 ```
 
+> **Authority scope:** This document is a non-authoritative public projection of the approved commercialization posture, not an operation-specific grant or a current deployment attestation. The table below does not independently authorize a new marketplace submission, indexing payment, experiment activation, or deployment. Current corporate commercial decisions and technical/production authority remain separately governed by the canonical corporate repository and Nova Core, respectively. Applicable operation-specific approvals and evidence gates remain controlling.
+
 ## Current authorization by plane
 
 ```yaml
